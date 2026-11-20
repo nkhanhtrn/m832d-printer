@@ -28,7 +28,13 @@ Bought: Amazon.ca B0D7HGZYDK. Working CUPS setup completed Nov 15 2026.
 
 - SETUP: `1f 11 08` + `1f 11 37 37` + `aa ab ac 02` + `1f 11 02 <density>` +
   `1f 11 0b` + `1f 11 35 <compression>` (density 2 default; heat fixed 0x37)
-- FOOTER (job/page terminator): `1b 64 02 1b 64 02` (ESC d 2 feed, twice)
+- FOOTER (job/page terminator): `1b 64 02 1b 64 02` (ESC d 2 feed, twice).
+  **FIRMWARE QUIRK: the full two-feed footer must terminate EVERY page.** The
+  upstream filter emitted a single `1b 64 02` between pages — this firmware
+  silently discards all pages before the last one's SETUP (2-page job → only
+  page 2 prints, job shows completed-successfully). Fixed in our filter.py
+  (_page_output always extends FOOTER). The Android app corroborates: it frames
+  each page with a status query + ESC @ reset (M832Raster.writeUncompressed).
 - Raster: uncompressed GS v 0 payloads (`1d 76 30 00 ...`), 300dpi
 - Density map (PPD): Default=2 Fine=1 Medium=2 Thick=4
 

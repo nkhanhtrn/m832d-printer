@@ -114,11 +114,11 @@ def _page_output(page: Page, options: Options, has_next):
     for start in range(0, len(rows), 65535):
         block = b"".join(rows[start:start + 65535])
         output.extend(raster_block(row_bytes, len(rows[start:start + 65535]), block))
+    # This firmware (Jieli M832D) discards pages that are not terminated by
+    # the complete two-feed footer: with a single-feed separator every page
+    # before the last one is silently dropped.  Terminate each page fully.
     if has_next:
-        if options.page_pause:
-            output.extend(FOOTER)
-        else:
-            output.extend(feed())
+        output.extend(FOOTER)
     return bytes(output), len(rows)
 
 
