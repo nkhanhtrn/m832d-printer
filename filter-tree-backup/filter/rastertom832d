@@ -1,0 +1,3 @@
+#!/usr/bin/env -S PYTHONPATH=/var/tmp/m832d/lib /usr/bin/python3
+from m832d_filter.filter import main
+raise SystemExit(main())

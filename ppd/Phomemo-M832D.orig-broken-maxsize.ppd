@@ -1,0 +1,130 @@
+*PPD-Adobe: "4.3"
+*%%%% PPD file for M832D with CUPS.
+*%%%% Created by the CUPS PPD Compiler CUPS v2.4.19.
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "Phomemo-M832D.ppd"
+*Product: "(M832D)"
+*Manufacturer: "Phomemo"
+*ModelName: "Phomemo M832D"
+*ShortNickName: "Phomemo M832D"
+*NickName: "Phomemo M832D"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "1"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*% Driver-defined attributes...
+*cupsSNMPSupplies: "false"
+*cupsVersion: 2.4
+*cupsModelNumber: 0
+*cupsManualCopies: False
+*cupsFilter: "application/vnd.cups-raster 100 /usr/local/lib/m832d/filter/rastertom832d"
+*cupsLanguages: "en"
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: w53h70
+*PageSize w53h70/Label 53mm x 70mm: "<</PageSize[150 198]/ImagingBBox null>>setpagedevice"
+*PageSize w80h106/Label 80mm x 106mm: "<</PageSize[227 300]/ImagingBBox null>>setpagedevice"
+*PageSize w110h146/Label 110mm x 146mm: "<</PageSize[312 414]/ImagingBBox null>>setpagedevice"
+*PageSize Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+*OpenUI *PageRegion/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: w53h70
+*PageRegion w53h70/Label 53mm x 70mm: "<</PageSize[150 198]/ImagingBBox null>>setpagedevice"
+*PageRegion w80h106/Label 80mm x 106mm: "<</PageSize[227 300]/ImagingBBox null>>setpagedevice"
+*PageRegion w110h146/Label 110mm x 146mm: "<</PageSize[312 414]/ImagingBBox null>>setpagedevice"
+*PageRegion Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*PageRegion A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+*DefaultImageableArea: w53h70
+*ImageableArea w53h70/Label 53mm x 70mm: "0 0 150.236221313477 198.425201416016"
+*ImageableArea w80h106/Label 80mm x 106mm: "0 0 226.771667480469 300.472442626953"
+*ImageableArea w110h146/Label 110mm x 146mm: "0 0 311.81103515625 413.858276367188"
+*ImageableArea Letter/US Letter: "14.173229217529 29.990550994873 597.826782226562 762.009460449219"
+*ImageableArea A4/A4: "14.173229217529 29.990550994873 580.826782226562 812.009460449219"
+*DefaultPaperDimension: w53h70
+*PaperDimension w53h70/Label 53mm x 70mm: "150.236221313477 198.425201416016"
+*PaperDimension w80h106/Label 80mm x 106mm: "226.771667480469 300.472442626953"
+*PaperDimension w110h146/Label 110mm x 146mm: "311.81103515625 413.858276367188"
+*PaperDimension Letter/US Letter: "612 792"
+*PaperDimension A4/A4: "595 842"
+*MaxMediaWidth: "612.283508300781"
+*MaxMediaHeight: "0"
+*HWMargins: 0 0 0 0
+*CustomPageSize True: "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 0 612.283508300781
+*ParamCustomPageSize Height: 2 points 0 0
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 10 AnySetup *Resolution
+*DefaultResolution: 300dpi
+*Resolution 300dpi/300dpi: "<</HWResolution[300 300]/cupsBitsPerColor 8/cupsRowCount 0/cupsRowFeed 0/cupsRowStep 0>>setpagedevice"
+*CloseUI: *Resolution
+*OpenUI *ColorModel/Color Mode: PickOne
+*OrderDependency: 10 AnySetup *ColorModel
+*DefaultColorModel: Gray
+*ColorModel Gray/Grayscale: "<</cupsColorSpace 0/cupsColorOrder 0/cupsCompression 0>>setpagedevice"
+*CloseUI: *ColorModel
+*OpenUI *M832DDarkness/Darkness: PickOne
+*OrderDependency: 10 DocumentSetup *M832DDarkness
+*DefaultM832DDarkness: Default
+*M832DDarkness Default/Default: ""
+*M832DDarkness Fine/Fine: ""
+*M832DDarkness Medium/Medium: ""
+*M832DDarkness Thick/Thick: ""
+*CloseUI: *M832DDarkness
+*OpenUI *M832DThreshold/Threshold: PickOne
+*OrderDependency: 10 AnySetup *M832DThreshold
+*DefaultM832DThreshold: 160
+*M832DThreshold 160/160: ""
+*M832DThreshold 128/128: ""
+*M832DThreshold 192/192: ""
+*CloseUI: *M832DThreshold
+*OpenUI *M832DRendering/Grayscale rendering: PickOne
+*OrderDependency: 10 AnySetup *M832DRendering
+*DefaultM832DRendering: Atkinson
+*M832DRendering Atkinson/Atkinson: ""
+*M832DRendering FloydSteinberg/Floyd-Steinberg: ""
+*M832DRendering Threshold/Binary threshold: ""
+*CloseUI: *M832DRendering
+*OpenUI *M832DRotation/Rotation: PickOne
+*OrderDependency: 10 AnySetup *M832DRotation
+*DefaultM832DRotation: 0
+*M832DRotation 0/0: ""
+*M832DRotation 90/90: ""
+*M832DRotation 180/180: ""
+*M832DRotation 270/270: ""
+*CloseUI: *M832DRotation
+*OpenUI *M832DOffsetX/Horizontal offset: PickOne
+*OrderDependency: 10 AnySetup *M832DOffsetX
+*DefaultM832DOffsetX: 0
+*M832DOffsetX 0/0: ""
+*M832DOffsetX 8/8: ""
+*CloseUI: *M832DOffsetX
+*OpenUI *M832DOffsetY/Vertical offset: PickOne
+*OrderDependency: 10 AnySetup *M832DOffsetY
+*DefaultM832DOffsetY: 0
+*M832DOffsetY 0/0: ""
+*M832DOffsetY 8/8: ""
+*CloseUI: *M832DOffsetY
+*OpenUI *M832DPagePause/Pause between pages: PickOne
+*OrderDependency: 10 DocumentSetup *M832DPagePause
+*DefaultM832DPagePause: 0
+*M832DPagePause 0/Off: ""
+*M832DPagePause 5/5 seconds: ""
+*M832DPagePause 10/10 seconds: ""
+*M832DPagePause 20/20 seconds: ""
+*M832DPagePause 30/30 seconds: ""
+*CloseUI: *M832DPagePause
+*DefaultFont: Courier
+*% End of Phomemo-M832D.ppd, 05378 bytes.

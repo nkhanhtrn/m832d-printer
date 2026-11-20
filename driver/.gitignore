@@ -1,0 +1,10 @@
+log
+*.log
+*.btsnoop
+*.pcap
+*.ppd
+
+__pycache__
+
+images/
+research/artifacts/local/

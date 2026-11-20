@@ -1,0 +1,12 @@
+[Unit]
+Description=M832D label printer USB keepalive
+After=cups.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/lib/m832d/keepalive.sh
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
